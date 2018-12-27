@@ -1,5 +1,3 @@
-# Config Files
-
 Cotton comes with a simple Config File Loader. To use it in your mod you simply have to create a POJO containing all your config variables and then load it in your Mod's init method.
 
 ## Creating a config POJO
