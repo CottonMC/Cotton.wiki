@@ -3,3 +3,4 @@
     * [Basic Config POJO](https://github.com/CottonMC/cotton/wiki/Config-Files#creating-a-config-pojo)
     * [Comments](https://github.com/CottonMC/cotton/wiki/Config-Files#adding-comments)
     * [Loading Configs](https://github.com/CottonMC/cotton/wiki/Config-Files#loading-it-in-your-mods-init-method)
+* [Mod Logger](https://github.com/CottonMC/cotton/wiki/Mod-Logger)
