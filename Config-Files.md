@@ -17,7 +17,7 @@ public class FooConfig {
 ```
 This config file will be saved as FooConfigFile.conf.
 
-### Adding comments
+## Adding comments
 While in smaller config files it might still be obvious what each option means bigger mods might want to add comments to their config files. To accommodate this we are using the jankson json parser. This allows us to support both single line and multi line comments.
 The easiest way to add a comment to a property is to use the comment annotation:
 ```
