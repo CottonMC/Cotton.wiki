@@ -3,7 +3,7 @@ Common Items and Blocks are our solutions to having 15 different versions of Cop
 ...Are you still reading this? Shit. Apparently, you are either too stubborn to use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Cottn-Resources) (Go and check it out now, it's awesome!) or want to add a common item that isn't supported by the [**awesome Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Cotton-Resources).
 
 ## How do Common Items and Blocks work?
-Well, all Cotton's Common Items and Block really do is that it checks if a block or item has already been registered for a given name. If yes it will return the block/item to you. If not it will use the default block or Item you have provided. Sounds complicated? It isn't. Let me show you an example:
+Well, all Cotton's Common Items and Blocks really do is that it checks if a block or item has already been registered for a given name. If yes it will return the block/item to you. If not it will use the default block or Item you have provided. Sounds complicated? It isn't. Let me show you an example:
 
 ### Adding a Common Item
 Let's say you want to use an adamantium_ingot in your mod and also make sure that it is compatible with other mods that may add it. After making sure that [Cotton Resources](https://github.com/CottonMC/cotton-resources/wiki/Cotton-Resources) doesn't support adamantium ingots (go check [now](https://github.com/CottonMC/cotton-resources/wiki/Cotton-Resources)) you decide to implement it yourself. All you have to do is to follow these 2 simple steps:
