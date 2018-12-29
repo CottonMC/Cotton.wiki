@@ -23,7 +23,7 @@ public void onInitialize() {
 
 #### 2. Provide resources for it
 Just like for any other item you will have to create an item model JSON file, a translation key, and a texture. The only difference to what you would normally do is that you will have to use the namespace "cotton" instead of your modid.
-And that it! When another mod now tries to add an item called "admantium_ingot" it will end up using the same item you are.
+And that's it! When another mod tries to add an item called "admantium_ingot" it will end up using the same item you are.
 
 ### Adding a Common Block
 Let's say that after adding adamantium ingot you decide that you also want to add adamantium_ore to your mod. After (again) making sure that [Cotton Resources](https://github.com/CottonMC/cotton-resources/wiki/Cotton-Resources) doesn't support adamantium ore you can follow these 2 steps below to add it yourself:
