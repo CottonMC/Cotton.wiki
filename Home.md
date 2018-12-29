@@ -6,4 +6,4 @@ This is a wiki intended for mod developers that intend to use the cotton API in 
 #TODO: ADD ME
 
 ### Getting Started
-We recommend that you start by looking at the Config Manager and the Mod Logger. Feel free to drop in on our discord if you have any questions.
+We recommend that you start by looking at the Config Manager and the Mod Logger. Feel free to join our discord if you have any questions.
