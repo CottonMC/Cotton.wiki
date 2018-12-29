@@ -42,5 +42,5 @@ CommonBlocks.register("adamantium_ore", adamantium_ore, blockItem);
 #### 2. Provide resources for it
 The same thing as above, you will now need to provide resources for your new block. So add a blockstate.json, block model, item model, translation key, and a texture file to the "cotton" namespace.
 
-### Using common items in Recipes and Loot Tables
+### Using Common Items in Recipes and Loot Tables
 # COMING SOON
