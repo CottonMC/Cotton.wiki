@@ -1,6 +1,6 @@
-Common Items and Blocks are our solution to having 15 different versions of Copper with different textures. But if you are reading this you are probably more interested in [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources). If possible _**ALWAYS**_ use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) instead of Common Items and Blocks. So Stop reading this now and click [**THIS LINK**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
+Common Items and Blocks are our solutions to having 15 different versions of Copper with different textures. But if you are reading this you are probably more interested in [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources). If possible _**ALWAYS**_ use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) instead of Common Items and Blocks. So Stop reading this now and click [**THIS LINK**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
 <br/><br/><br/><br/>
-...Are you still reading this? Shit. Apparently you are either too stubborn to use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) (Go and check it out now, it's awesome!) or want to add a common item that isn't supported by the [**awesome Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
+...Are you still reading this? Shit. Apparently, you are either too stubborn to use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) (Go and check it out now, it's awesome!) or want to add a common item that isn't supported by the [**awesome Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
 
 ## How do Common Items and Blocks work?
 Well, all Cotton's Common Items and Block really do is that it checks if a block or item has already been registered for a given name. If yes it will return the block/item to you. If not it will use the default block or Item you have provided. Sounds complicated? It isn't. Let me show you an example:
@@ -40,7 +40,7 @@ CommonBlocks.register("adamantium_ore", adamantium_ore, blockItem);
 > Tip: If you provide your own BlockItem and want to make it easier for users to find your block item consider adding it to Cotton's Common tab!
 
 #### 2. Provide resources for it
-Same thing as above, you will now need to provide reosurces for you new block. So add a blockstate.json, block model, item model, translation key, and a texture to the "cotton" namespace.
+Same thing as above, you will now need to provide resources for your new block. So add a blockstate.json, block model, item model, translation key, and a texture to the "cotton" namespace.
 
 ### Using common items in Recipes and Loot Tables
-#COMING SOON
+# COMING SOON
