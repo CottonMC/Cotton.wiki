@@ -1,4 +1,4 @@
-Common Items and Blocks are our solutions to having 15 different versions of Copper with different textures. But if you are reading this you are probably more interested in [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources). If possible _**ALWAYS**_ use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) instead of Common Items and Blocks. So Stop reading this now and click [**THIS LINK**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
+Common Items and Blocks are our solutions to having 15 different versions of Copper with different textures. But if you are reading this you are probably more interested in [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources). If possible _**ALWAYS**_ use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) instead of Common Items and Blocks. So stop reading this now and click [**THIS LINK**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
 <br/><br/><br/><br/>
 ...Are you still reading this? Shit. Apparently, you are either too stubborn to use [**Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources) (Go and check it out now, it's awesome!) or want to add a common item that isn't supported by the [**awesome Cotton Resources**](https://github.com/CottonMC/cotton-resources/wiki/Common-Resources).
 
@@ -22,7 +22,7 @@ public void onInitialize() {
 >Tip: If you want to make it easier for users to find your item consider adding it to Cotton's Common tab!
 
 #### 2. Provide resources for it
-Just like for any other item you will have to create an item model json file, a translation key, and a texture. The only difference to what you would normally do is that you will have to use the namespace "cotton" instead of your modid.
+Just like for any other item you will have to create an item model JSON file, a translation key, and a texture. The only difference to what you would normally do is that you will have to use the namespace "cotton" instead of your modid.
 And that it! When another mod now tries to add an item called "admantium_ingot" it will end up using the same item you are.
 
 ### Adding a Common Block
@@ -40,7 +40,7 @@ CommonBlocks.register("adamantium_ore", adamantium_ore, blockItem);
 > Tip: If you provide your own BlockItem and want to make it easier for users to find your block item consider adding it to Cotton's Common tab!
 
 #### 2. Provide resources for it
-Same thing as above, you will now need to provide resources for your new block. So add a blockstate.json, block model, item model, translation key, and a texture to the "cotton" namespace.
+The same thing as above, you will now need to provide resources for your new block. So add a blockstate.json, block model, item model, translation key, and a texture file to the "cotton" namespace.
 
 ### Using common items in Recipes and Loot Tables
 # COMING SOON
