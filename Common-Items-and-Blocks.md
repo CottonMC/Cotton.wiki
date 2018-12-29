@@ -37,7 +37,7 @@ Block adamantium_ore = new Block(Block.Settings.copy(Blocks.STONE));
 BlockItem blockItem = new BlockItem(adamantium_ore, new Item.Settings().itemGroup(Cotton.commonGroup));
 CommonBlocks.register("adamantium_ore", adamantium_ore, blockItem);
 ```
-> Tip: If you provide your own BlockItem and want to make it easier for users to find your block item consider adding it to Cotton's Common tab!
+> Tip: If you provide your own BlockItem and want to make it easier for users to find it consider adding it to Cotton's Common tab!
 
 #### 2. Provide resources for it
 The same thing as above, you will now need to provide resources for your new block. So add a blockstate.json, block model, item model, translation key, and a texture file to the "cotton" namespace.
