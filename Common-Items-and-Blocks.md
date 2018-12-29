@@ -30,7 +30,9 @@ Let's say that after adding adamantium ingot you decide that you also want to ad
 
 #### 1. Register your Block using CommonBlock.register()
 This time there are two methods you can call. The first one is pretty much identical to the registerItem mentioned above:
-```CommonBlocks.register("adamantium_ore", new Block(Block.Settings.copy(Blocks.STONE)));```
+```
+CommonBlocks.register("adamantium_ore", new Block(Block.Settings.copy(Blocks.STONE)));
+```
 This is the default and what you will want to use in almost all cases. This function also takes care of registering the BlockItem for you. However, in some cases, you might want to use a custom BlockItem. In these cases you can use the following function:
 ```
 Block adamantium_ore = new Block(Block.Settings.copy(Blocks.STONE));
