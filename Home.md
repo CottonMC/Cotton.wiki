@@ -2,7 +2,7 @@
 
 This is a wiki intended for mod developers that intend to use the cotton API in their mod. If you are a user make sure to check out our guide for players instead.
 
-### Setting up your dev environment
+### Setting up your dev environment (Outdated, we've fixing this page)
 We're working on setting up a proper Maven. For now:
 1. download the source(s) for the Cotton mods you need.
 2. In each, run `gradle publishToMavenLocal`.
