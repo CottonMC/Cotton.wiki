@@ -1,7 +1,7 @@
-Cotton includes some small tweaks that improve the game.
+Cotton includes some small tweaks that improve the game. They can be found in the [cotton-tweaks repository](https://github.com/CottonMC/cotton-tweaks).
 
-## :carrot: Dispenser planting
-Dispensers can now plant seeds and other crop items.
+## Dispenser placing
+Dispensers can now place blocks in front of them.
 
-## :fire: Torch placement
-Torch placement can now check the collision box of the block below to allow placing torches on more blocks, like grindstones.
+## Fluids in cauldrons (WIP)
+Lava can now be placed in cauldrons.
