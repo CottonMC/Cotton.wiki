@@ -9,4 +9,5 @@
     * [Adding a Common Item](https://github.com/CottonMC/cotton/wiki/Common-Items-and-Blocks#adding-a-common-item)
     * [Adding a Common Block](https://github.com/CottonMC/cotton/wiki/Common-Items-and-Blocks#adding-a-common-block)
     * [Using Common Items and Block](https://github.com/CottonMC/cotton/wiki/Common-Items-and-Blocks#using-common-items-in-recipes-and-loot-tables)
+* [**GUIs**](https://github.com/CottonMC/cotton/wiki/Getting-Started-with-GUIs)
 * **[[:sparkles: Tweaks|Tweaks]]**
