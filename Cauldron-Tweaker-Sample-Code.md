@@ -1,4 +1,4 @@
-Below is a sample script, written in JavaScript, to register two new cauldron behaviors through the Cotton Tweaker system. It would be placed at the location `data/cotton/tweaker/sample_script.js`.
+Below is a sample script, written in JavaScript, to register two new cauldron behaviors through the Cotton Tweaker system. It would be placed at the location `data/cotton/tweaker/cauldron_sample.js`.
 ```js
 //Util class for getting registered stuff that's obfuscated in production
 var TweakerUtils = Java.type('io.github.cottonmc.cotton.tweaker.TweakerUtils');
