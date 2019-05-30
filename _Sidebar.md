@@ -10,6 +10,7 @@
     * [Adding a Common Block](https://github.com/CottonMC/cotton/wiki/Common-Items-and-Blocks#adding-a-common-block)
     * [Using Common Items and Block](https://github.com/CottonMC/cotton/wiki/Common-Items-and-Blocks#using-common-items-in-recipes-and-loot-tables)
 * [**Cotton Tweakers**](https://github.com/CottonMC/cotton/wiki/Introduction-to-Tweakers)
+    * [Recipe Tweakers](https://github.com/CottonMC/cotton/wiki/Recipe-Tweaker-Sample-Code)
     * [Cauldron Tweakers](https://github.com/CottonMC/cotton/wiki/Cauldron-Tweaker-Sample-Code)
 * [**GUIs**](https://github.com/CottonMC/cotton/wiki/Getting-Started-with-GUIs)
 * **[Tweaks module](https://github.com/CottonMC/cotton/wiki/Tweaks)**
