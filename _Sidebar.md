@@ -12,5 +12,6 @@
 * [**Cotton Tweakers**](https://github.com/CottonMC/cotton/wiki/Introduction-to-Tweakers)
     * [Recipe Tweakers](https://github.com/CottonMC/cotton/wiki/Recipe-Tweaker-Sample-Code)
     * [Cauldron Tweakers](https://github.com/CottonMC/cotton/wiki/Cauldron-Tweaker-Sample-Code)
+    * [[Creating a Tweaker Add-On]]
 * [**GUIs**](https://github.com/CottonMC/cotton/wiki/Getting-Started-with-GUIs)
 * **[Tweaks module](https://github.com/CottonMC/cotton/wiki/Tweaks)**
