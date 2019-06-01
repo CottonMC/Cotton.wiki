@@ -30,8 +30,8 @@ var dict = {
 RecipeTweaker.addShaped(pattern, dict, TweakerUtils.createItemStack("minecraft:ladder", 6));
 
 //create a recipe to smelt a bottle of water -> a bottle of dragon's breath.
-//put a & at the front of an ID to look for a specific potion.
-RecipeTweaker.addSmelting("&minecraft:water", TweakerUtils.createItemStack("minecraft:dragon_breath", 1), 200, 0.35);
+//use a getter syntax (two IDs separated by ->) for special getters like potions
+RecipeTweaker.addSmelting("minecraft:potion->minecraft:water", TweakerUtils.createItemStack("minecraft:dragon_breath", 1), 200, 0.35);
 
 //create a recipe to blast a piece of coal -> a diamond. Takes 4x the fuel and time of a standard blasting operation.
 RecipeTweaker.addBlasting("minecraft:coal", TweakerUtils.createItemStack("minecraft:diamond", 1), 400, 0.7);
