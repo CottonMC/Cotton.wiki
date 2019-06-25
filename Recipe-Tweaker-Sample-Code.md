@@ -1,3 +1,4 @@
+**Moved to LibCD**
 Below is a sample script, written in JavaScript, to register new recipes for each vanilla recipe type through the Cotton Tweaker system. It would be placed at the location `data/cotton/tweaker/recipe_sample.js`.
 ```js
 //Util class for getting registered stuff that's obfuscated in production
