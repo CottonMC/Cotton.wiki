@@ -1,10 +1,5 @@
 Below is a sample script, written in JavaScript, to register two new cauldron behaviors through the Cotton Tweaker system. It would be placed at the location `data/cotton/tweaker/cauldron_sample.js`.
 ```js
-//Util class for getting registered stuff that's obfuscated in production
-var TweakerUtils = Java.type('io.github.cottonmc.cotton.tweaker.TweakerUtils');
-//The tweaker class to register into
-var CauldronTweaker = Java.type('io.github.cottonmc.cotton.tweaker.CauldronTweaker');
-
 //Classes to construct using lambdas
 var Predicate = Java.type('java.util.function.Predicate');
 var CauldronBehavior = Java.type('io.github.cottonmc.cotton.cauldron.CauldronBehavior');
